@@ -1,0 +1,97 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="ASUS"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-11-11 09:54:43 PM"/>
+        <attribute name="created" value="QVNVUztVU0VSOzIwMjUtMTEtMTE7MDk6MzY6MjUgUE07MTkxNw=="/>
+        <attribute name="edited" value="QVNVUztVU0VSOzIwMjUtMTEtMTE7MDk6NTQ6NDMgUE07MTsyMDI1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="SetMotorA" type="Integer" array="False" size=""/>
+            <declare name="SetMotorB" type="Integer" array="False" size=""/>
+            <if expression="Up&amp;&amp;CirclePressed">
+                <then>
+                    <assign variable="SetMotorA" expression="255"/>
+                    <assign variable="SetMotorB" expression="255/2"/>
+                </then>
+                <else>
+                    <if expression="Up&amp;&amp;SquarePressed">
+                        <then>
+                            <assign variable="SetMotorA" expression="255/2"/>
+                            <assign variable="SetMotorB" expression="255"/>
+                        </then>
+                        <else>
+                            <if expression="UpPressed">
+                                <then>
+                                    <assign variable="SetMotorA" expression="255"/>
+                                    <assign variable="SetMotorB" expression="255"/>
+                                </then>
+                                <else>
+                                    <if expression="Down&amp;&amp;CirclePressed">
+                                        <then>
+                                            <assign variable="SetMotorA" expression="-255"/>
+                                            <assign variable="SetMotorB" expression="-255/2"/>
+                                        </then>
+                                        <else>
+                                            <if expression="Down&amp;&amp;SquarePressed">
+                                                <then>
+                                                    <assign variable="SetMotorA" expression="-255/2"/>
+                                                    <assign variable="SetMotorB" expression="-255"/>
+                                                </then>
+                                                <else>
+                                                    <if expression="DownPressed">
+                                                        <then>
+                                                            <assign variable="SetMotorA" expression="-255"/>
+                                                            <assign variable="SetMotorB" expression="-255"/>
+                                                        </then>
+                                                        <else>
+                                                            <if expression="RightPressed">
+                                                                <then>
+                                                                    <assign variable="SetMotorA" expression="255"/>
+                                                                    <assign variable="SetMotorB" expression="0"/>
+                                                                </then>
+                                                                <else>
+                                                                    <if expression="LeftPressed">
+                                                                        <then>
+                                                                            <assign variable="SetMotorA" expression="0"/>
+                                                                            <assign variable="SetMotorB" expression="255"/>
+                                                                        </then>
+                                                                        <else>
+                                                                            <if expression="CirclePressed">
+                                                                                <then>
+                                                                                    <assign variable="SetMotorA" expression="255"/>
+                                                                                    <assign variable="SetMotorB" expression="-255"/>
+                                                                                </then>
+                                                                                <else>
+                                                                                    <if expression="SquarePressed">
+                                                                                        <then>
+                                                                                            <assign variable="SetMotorA" expression="-255"/>
+                                                                                            <assign variable="SetMotorB" expression="255"/>
+                                                                                        </then>
+                                                                                        <else/>
+                                                                                    </if>
+                                                                                </else>
+                                                                            </if>
+                                                                        </else>
+                                                                    </if>
+                                                                </else>
+                                                            </if>
+                                                        </else>
+                                                    </if>
+                                                </else>
+                                            </if>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
